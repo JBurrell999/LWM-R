@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/lwmr.egg-info/PKG-INFO
+src/lwmr.egg-info/SOURCES.txt
+src/lwmr.egg-info/dependency_links.txt
+src/lwmr.egg-info/top_level.txt
